@@ -1,0 +1,123 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 8%;
+    background-color: rgb(25, 68, 185);
+}
+
+.header img {
+    width: 50px;
+    height: 50px;
+}
+
+.pagename {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+ul {
+    list-style: none;
+}
+
+.header ul {
+    display: flex;
+    gap: 60px;
+    font-size: 30px;
+}
+
+.buttonicon {
+    display: flex;
+    gap: 40px;
+}
+
+.buttonicon img {
+    height: 40px;
+    width: 40px;
+}
+
+.hero {
+    padding: 0px 8%;
+    position: relative;
+}
+
+.hero div{
+    position: absolute;
+    top: 30%;
+    left: 12%;
+    color: white;
+    font-size: 20px;
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+ span {
+    color: rgb(72, 9, 244);
+ }
+
+.hero img {
+    width: 100%;
+    height: 500px;
+}
+
+.hero button {
+    width: 150px;
+    height: 30px;
+    background-color: rgb(72, 9, 244);
+    border: solid rgb(72, 9, 244);
+    border-radius: 5px;
+}
+
+h3 {
+    font-size: 30px;
+    text-align: center;
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+}
+
+.products {
+    display: flex;
+    height: auto;
+    width: 200px;
+    flex-direction: column;
+    border: 2px solid black;
+    gap: 15px;
+    padding: 10px;
+    font-size: 20px;
+}
+
+
+.products img {
+    width: 100%;
+    height: 200px;
+}
+
+
+.buttonstyle img {
+    width: 16px;
+    height: 16px;
+    margin: 0px 5px;
+}
+
+.buttonstyle {
+    width: 100%;
+    height: 30px;
+    background-color: rgb(72, 9, 244);
+    border: solid rgb(72, 9, 244);
+    border-radius: 5px;
+    align-items: center;
+    font-size: 15px;
+}
